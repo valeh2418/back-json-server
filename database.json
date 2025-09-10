@@ -1,0 +1,288 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Ana Torres",
+      "correo": "ana.torres@email.com",
+      "contraseña": "pass1234"
+    },
+    {
+      "id": 2,
+      "nombre": "Luis Pérez",
+      "correo": "luis.perez@email.com",
+      "contraseña": "luispass"
+    },
+    {
+      "id": 3,
+      "nombre": "María Gómez",
+      "correo": "maria.gomez@email.com",
+      "contraseña": "mariapass"
+    },
+    {
+      "id": 4,
+      "nombre": "Carlos Ruiz",
+      "correo": "carlos.ruiz@email.com",
+      "contraseña": "carlospass"
+    },
+    {
+      "id": 5,
+      "nombre": "Sofía Herrera",
+      "correo": "sofia.herrera@email.com",
+      "contraseña": "sofiapass"
+    },
+    {
+      "id": 6,
+      "nombre": "Jorge Díaz",
+      "correo": "jorge.diaz@email.com",
+      "contraseña": "jorgepass"
+    },
+    {
+      "id": 7,
+      "nombre": "Lucía Castro",
+      "correo": "lucia.castro@email.com",
+      "contraseña": "luciapass"
+    },
+    {
+      "id": 8,
+      "nombre": "Miguel Rojas",
+      "correo": "miguel.rojas@email.com",
+      "contraseña": "miguelpass"
+    },
+    {
+      "id": 9,
+      "nombre": "Paula Vargas",
+      "correo": "paula.vargas@email.com",
+      "contraseña": "paulapass"
+    },
+    {
+      "id": 10,
+      "nombre": "Andrés Silva",
+      "correo": "andres.silva@email.com",
+      "contraseña": "andrespass"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop HP",
+      "descripción": "Laptop 15 pulgadas",
+      "precio": 2500,
+      "cantidad": 10
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse Logitech",
+      "descripción": "Mouse inalámbrico",
+      "precio": 80,
+      "cantidad": 50
+    },
+    {
+      "id": 3,
+      "nombre": "Teclado Genius",
+      "descripción": "Teclado USB",
+      "precio": 60,
+      "cantidad": 30
+    },
+    {
+      "id": 4,
+      "nombre": "Monitor Samsung",
+      "descripción": "Monitor 24 pulgadas",
+      "precio": 900,
+      "cantidad": 15
+    },
+    {
+      "id": 5,
+      "nombre": "Impresora Epson",
+      "descripción": "Impresora multifuncional",
+      "precio": 700,
+      "cantidad": 8
+    },
+    {
+      "id": 6,
+      "nombre": "Tablet Lenovo",
+      "descripción": "Tablet 10 pulgadas",
+      "precio": 1200,
+      "cantidad": 12
+    },
+    {
+      "id": 7,
+      "nombre": "Disco Duro WD",
+      "descripción": "Disco duro externo 1TB",
+      "precio": 350,
+      "cantidad": 20
+    },
+    {
+      "id": 8,
+      "nombre": "Memoria USB Kingston",
+      "descripción": "Memoria 32GB",
+      "precio": 40,
+      "cantidad": 100
+    },
+    {
+      "id": 9,
+      "nombre": "Cámara Logitech",
+      "descripción": "Cámara web HD",
+      "precio": 150,
+      "cantidad": 25
+    },
+    {
+      "id": 10,
+      "nombre": "Silla Gamer",
+      "descripción": "Silla ergonómica",
+      "precio": 600,
+      "cantidad": 7
+    },
+    {
+      "id": 11,
+      "nombre": "Router TP-Link",
+      "descripción": "Router WiFi",
+      "precio": 120,
+      "cantidad": 18
+    },
+    {
+      "id": 12,
+      "nombre": "Proyector Epson",
+      "descripción": "Proyector HD",
+      "precio": 1300,
+      "cantidad": 5
+    },
+    {
+      "id": 13,
+      "nombre": "Altavoces Bose",
+      "descripción": "Parlantes Bluetooth",
+      "precio": 400,
+      "cantidad": 10
+    },
+    {
+      "id": 14,
+      "nombre": "Smartwatch Xiaomi",
+      "descripción": "Reloj inteligente",
+      "precio": 250,
+      "cantidad": 22
+    },
+    {
+      "id": 15,
+      "nombre": "Auriculares Sony",
+      "descripción": "Auriculares inalámbricos",
+      "precio": 300,
+      "cantidad": 16
+    },
+    {
+      "id": 16,
+      "nombre": "Cargador Anker",
+      "descripción": "Cargador rápido USB",
+      "precio": 60,
+      "cantidad": 40
+    },
+    {
+      "id": 17,
+      "nombre": "Micro SD SanDisk",
+      "descripción": "Tarjeta 64GB",
+      "precio": 70,
+      "cantidad": 60
+    },
+    {
+      "id": 18,
+      "nombre": "Batería portátil",
+      "descripción": "Power bank 10000mAh",
+      "precio": 110,
+      "cantidad": 35
+    },
+    {
+      "id": 19,
+      "nombre": "Cable HDMI",
+      "descripción": "Cable 2 metros",
+      "precio": 30,
+      "cantidad": 80
+    },
+    {
+      "id": 20,
+      "nombre": "Soporte Celular",
+      "descripción": "Soporte para escritorio",
+      "precio": 25,
+      "cantidad": 55
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Pedro López",
+      "telefono": "3001234567",
+      "direccion": "Calle 10 #5-20",
+      "barrio": "Centro",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 2,
+      "nombre": "Laura Martínez",
+      "telefono": "3109876543",
+      "direccion": "Carrera 15 #45-12",
+      "barrio": "Chapinero",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 3,
+      "nombre": "Juan Ramírez",
+      "telefono": "3204567890",
+      "direccion": "Calle 80 #20-30",
+      "barrio": "Suba",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 4,
+      "nombre": "Sandra Niño",
+      "telefono": "3012345678",
+      "direccion": "Carrera 7 #100-50",
+      "barrio": "Usaquén",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 5,
+      "nombre": "Felipe Torres",
+      "telefono": "3123456789",
+      "direccion": "Calle 26 #13-40",
+      "barrio": "Teusaquillo",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 6,
+      "nombre": "Diana Cárdenas",
+      "telefono": "3134567890",
+      "direccion": "Carrera 30 #25-60",
+      "barrio": "Galerías",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 7,
+      "nombre": "Camilo Rincón",
+      "telefono": "3145678901",
+      "direccion": "Calle 53 #16-22",
+      "barrio": "Barrios Unidos",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 8,
+      "nombre": "Paola Salazar",
+      "telefono": "3156789012",
+      "direccion": "Carrera 68 #80-15",
+      "barrio": "Engativá",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 9,
+      "nombre": "Oscar Mendoza",
+      "telefono": "3167890123",
+      "direccion": "Calle 170 #72-10",
+      "barrio": "Fontibón",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 10,
+      "nombre": "Natalia Pardo",
+      "telefono": "3178901234",
+      "direccion": "Carrera 50 #60-40",
+      "barrio": "Kennedy",
+      "ciudad": "Bogotá"
+    }
+  ]
+}
